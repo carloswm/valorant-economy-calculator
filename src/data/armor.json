@@ -1,0 +1,23 @@
+[
+  {
+    "id": "light-shield",
+    "name": "Light Shield",
+    "price": 400,
+    "type": "armor",
+    "category": "Armor"
+  },
+  {
+    "id": "regen-shield",
+    "name": "Regen Shield",
+    "price": 650,
+    "type": "armor",
+    "category": "Armor"
+  },
+  {
+    "id": "heavy-shield",
+    "name": "Heavy Shield",
+    "price": 1000,
+    "type": "armor",
+    "category": "Armor"
+  }
+]

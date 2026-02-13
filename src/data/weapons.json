@@ -1,0 +1,138 @@
+{
+  "Sidearms": [
+    {
+      "id": "classic",
+      "name": "Classic",
+      "price": 0,
+      "type": "weapon",
+      "category": "Sidearms"
+    },
+    {
+      "id": "shorty",
+      "name": "Shorty",
+      "price": 150,
+      "type": "weapon",
+      "category": "Sidearms"
+    },
+    {
+      "id": "frenzy",
+      "name": "Frenzy",
+      "price": 450,
+      "type": "weapon",
+      "category": "Sidearms"
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "price": 500,
+      "type": "weapon",
+      "category": "Sidearms"
+    },
+    {
+      "id": "sheriff",
+      "name": "Sheriff",
+      "price": 800,
+      "type": "weapon",
+      "category": "Sidearms"
+    }
+  ],
+  "SMGs": [
+    {
+      "id": "stinger",
+      "name": "Stinger",
+      "price": 1100,
+      "type": "weapon",
+      "category": "SMGs"
+    },
+    {
+      "id": "spectre",
+      "name": "Spectre",
+      "price": 1600,
+      "type": "weapon",
+      "category": "SMGs"
+    }
+  ],
+  "Rifles": [
+    {
+      "id": "bulldog",
+      "name": "Bulldog",
+      "price": 2050,
+      "type": "weapon",
+      "category": "Rifles"
+    },
+    {
+      "id": "guardian",
+      "name": "Guardian",
+      "price": 2250,
+      "type": "weapon",
+      "category": "Rifles"
+    },
+    {
+      "id": "phantom",
+      "name": "Phantom",
+      "price": 2900,
+      "type": "weapon",
+      "category": "Rifles"
+    },
+    {
+      "id": "vandal",
+      "name": "Vandal",
+      "price": 2900,
+      "type": "weapon",
+      "category": "Rifles"
+    }
+  ],
+  "Sniper": [
+    {
+      "id": "marshal",
+      "name": "Marshal",
+      "price": 950,
+      "type": "weapon",
+      "category": "Sniper"
+    },
+    {
+      "id": "outlaw",
+      "name": "Outlaw",
+      "price": 2400,
+      "type": "weapon",
+      "category": "Sniper"
+    },
+    {
+      "id": "operator",
+      "name": "Operator",
+      "price": 4700,
+      "type": "weapon",
+      "category": "Sniper"
+    }
+  ],
+  "Heavy": [
+    {
+      "id": "bucky",
+      "name": "Bucky",
+      "price": 850,
+      "type": "weapon",
+      "category": "Heavy"
+    },
+    {
+      "id": "judge",
+      "name": "Judge",
+      "price": 1850,
+      "type": "weapon",
+      "category": "Heavy"
+    },
+    {
+      "id": "ares",
+      "name": "Ares",
+      "price": 1600,
+      "type": "weapon",
+      "category": "Heavy"
+    },
+    {
+      "id": "odin",
+      "name": "Odin",
+      "price": 3200,
+      "type": "weapon",
+      "category": "Heavy"
+    }
+  ]
+}

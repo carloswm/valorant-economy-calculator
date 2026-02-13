@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-valorant-red: #ff4655;
+  --color-valorant-red-dark: #cc3844;
+  --color-valorant-dark: #0f1923;
+  --color-valorant-dark-lighter: #1a2634;
+  --color-valorant-gray: #2a3a4a;
+  --color-valorant-gray-light: #3a4f63;
+  --color-valorant-text: #ece8e1;
+  --color-valorant-text-muted: #8b9caa;
+  --color-safe: #4ade80;
+  --color-risk: #fbbf24;
+  --color-danger: #ef4444;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-valorant-dark);
+  color: var(--color-valorant-text);
+  font-family: var(--font-family-sans);
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-valorant-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-valorant-gray);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-valorant-gray-light);
+}
+
+/* Number input remove arrows */
+input[type='number']::-webkit-outer-spin-button,
+input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] {
+  -moz-appearance: textfield;
+}
